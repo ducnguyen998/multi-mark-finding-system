@@ -1,6 +1,6 @@
 # Multi-Model Mark Finding System
 
-**Master AI Server Module** for contact alignment inspection tasks, providing multi-model object detection, segmentation, dataset class-imbalance solving, and training with MLflow tracking.
+**Master AI Server Module** for alignment tasks, providing multi-model object detection, segmentation, dataset class-imbalance solving, and training with MLflow tracking.
 
 > By **ducnguyen.998**
 
