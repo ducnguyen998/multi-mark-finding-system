@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+venv*/
+.venv/
+env/
+ENV/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Uploaded & runtime files
+uploads/
+
+# Training runs & MLflow tracking
+runs/
+runs-*/
+mlruns/
+
+# Datasets & model weights
+models/weights/
+models/trainer/datasets/
+models/trainer/pretrained/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+*.ckpt
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
